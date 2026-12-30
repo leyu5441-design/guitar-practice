@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const endpoint='https://guitar-practice-stats.practice-stats.workers.dev/count';
+  const endpoint='https://guitar-practice-stats.practice-stats.workers.dev/visits';
   const toggle=document.getElementById('anon-ok');
   const read=k=>{try{return localStorage.getItem('gp.aggregate.'+k)}catch{return null}};
   const write=(k,v)=>{try{localStorage.setItem('gp.aggregate.'+k,v)}catch{}};

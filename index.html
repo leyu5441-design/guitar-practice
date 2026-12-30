@@ -359,9 +359,9 @@ dialog img{width:100%;display:block}
  <article class="panel"><h2>本周小结</h2><div id="totals"></div><div id="calendar"></div><small>近 28 天 · 颜色越深，练得越久</small></article></div>
  <article id="records" class="panel"><h2>每日明细</h2><div id="history"></div></article>
 </section>
-<details class="muted" style="margin:25px 0 10px;line-height:1.8;font-size:14px"><summary style="cursor:pointer">隐私与匿名统计</summary>
-<p>练习日志和录音只在本机处理。网站通过 Cloudflare 按日汇总访问次数、设备类别、曲目播放次数、前台播放秒数、手动调速及开启伴奏次数。浏览器仅在本机记住当天是否已计入访客，不发送识别码。拒绝统计不影响练琴。</p>
-<label><input type="checkbox" id="anon-ok"> 允许匿名统计</label></details>
+<details class="muted" style="margin:25px 0 10px;line-height:1.8;font-size:14px"><summary style="cursor:pointer">隐私设置</summary>
+<p>练习日志和录音只在本机处理。网站通过 Cloudflare 按日汇总访问次数、设备类别、曲目播放次数、前台播放秒数、手动调速及开启伴奏次数。Cloudflare 根据 IP 估算省级地区或国家，统计库只保存各地区的访问总数，不保存 IP 地址。浏览器仅在本机记住当天是否已计入访客，不发送识别码。关闭后不再上报，不影响练琴。</p>
+<label><input type="checkbox" id="anon-ok"> 允许汇总访问和使用情况</label></details>
 </main>
 <dialog id="source"><div class="spread"><b id="sourceTitle"></b><div class="grp"><button class="sm" id="zoom">放大</button><button id="close" class="sm">关闭</button></div></div><div id="originalContent"></div></dialog>
 <div id="toast" hidden role="status"></div>
@@ -1344,4 +1344,4 @@ window.addEventListener('pageshow',()=>{lastMs=Date.now();drawPlan()});
 document.addEventListener('visibilitychange',()=>{account();if(document.hidden){stopPreview();if(playing)pause();save()}else if(tab==='log')drawLog()});
 go('home');
 </script>
-<script src="./stats.js" defer></script></body></html>
+<script src="./stats.js?v=2" defer></script></body></html>
